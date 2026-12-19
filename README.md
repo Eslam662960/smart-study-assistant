@@ -94,3 +94,7 @@ API docs: http://localhost:8000/docs
 ## Troubleshooting
 - `Backend is not running`: start the FastAPI server first.
 - `503` on `/chat`: Ollama is stopped or the model is not pulled. Check `GET /health`.
+
+## Screenshot
+
+![App screenshot](ScreenShots/app.png)
